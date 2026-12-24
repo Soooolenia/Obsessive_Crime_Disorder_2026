@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 0222ff5b8e564bd418ecc63a7ce69ca4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 15641
+  packageName: Cinema Pro Cams - Film Lens & 3D Toolkit
+  packageVersion: 1.5.0.0
+  assetPath: Assets/Cinema Suite/About/Editor/ProductInfo.cs
+  uploadId: 329201

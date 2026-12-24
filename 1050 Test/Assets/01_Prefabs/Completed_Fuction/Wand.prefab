@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7356166215175152259
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 348300079614548035}
+  - component: {fileID: 7798337547768352528}
+  - component: {fileID: 171337278820621847}
+  m_Layer: 0
+  m_Name: Wand
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &348300079614548035
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7356166215175152259}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2, y: 1, z: 18}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8632983597076276803}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!136 &7798337547768352528
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7356166215175152259}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.9906616
+  m_Height: 2.9416735
+  m_Direction: 1
+  m_Center: {x: 0, y: -0.048701644, z: -0.004383087}
+--- !u!114 &171337278820621847
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7356166215175152259}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1be9d097041a944b9b9af617df1d1fa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Wand_Mechanics
+  playerNearby: 0
+  uiPrompt: {fileID: 0}
+  playerMechanic: {fileID: 0}
+  interactRaycast: {fileID: 0}
+--- !u!1001 &4721160142615969947
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 348300079614548035}
+    m_Modifications:
+    - target: {fileID: 3912056827962648280, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3912056827962648280, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3912056827962648280, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3912056827962648280, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3912056827962648280, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3912056827962648280, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3912056827962648280, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3912056827962648280, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3912056827962648280, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3912056827962648280, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3912056827962648280, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3912056827962648280, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3912056827962648280, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5300456121564579811, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_Name
+      value: Wand_Mesh
+      objectReference: {fileID: 0}
+    - target: {fileID: 5801804659689322103, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b50f7520662e6104fae6e594d9c2f652, type: 2}
+    - target: {fileID: 8242281596153822977, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: -1960896081449013329, guid: 5ba75faf140f1274d8dd92df093388f1, type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+--- !u!4 &8632983597076276803 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3912056827962648280, guid: bbd79cde9f532c44785c61fef8ba4646, type: 3}
+  m_PrefabInstance: {fileID: 4721160142615969947}
+  m_PrefabAsset: {fileID: 0}
